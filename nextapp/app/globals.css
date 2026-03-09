@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/* ─────────────────────────────────────────────
+   Liberia Market — Design System Variables
+   Brand: Action Blue #0052CC | WhatsApp Green #25D366
+   Background: #FFFFFF (white) / #F3F4F6 (section offset)
+   ───────────────────────────────────────────── */
+:root {
+  --primary:        #0052CC;
+  --primary-dark:   #003E99;
+  --primary-light:  #EBF2FF;
+  --wa-green:       #25D366;
+  --wa-dark:        #128C7E;
+  --bg-white:       #FFFFFF;
+  --bg-gray:        #F3F4F6;
+  --text-primary:   #111827;
+  --text-secondary: #6B7280;
+  --border:         #E5E7EB;
+  --danger:         #DC2626;
+  --warning:        #F59E0B;
+  --success:        #10B981;
+  --background:     #FFFFFF;
+  --foreground:     #111827;
+}
+
+/* Strict light theme — no dark mode overrides */
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+/* Thin brand scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: var(--bg-gray); }
+::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 99px; }
+
+/* Multi-line text clamps */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* iOS notch + Android gesture bar safe area */
+.pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); }
