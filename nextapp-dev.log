@@ -1,0 +1,25 @@
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://0.0.0.0:3000
+
+✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+✓ Ready in 579ms
+ GET /?_cb=1773071540088 200 in 1877ms (compile: 1712ms, render: 165ms)
+⨯ upstream image response failed for https://images.unsplash.com/photo-1696446702183-cbd17c59a8f3?w=600&q=75 404
+⚠ Cross origin request detected from 3000-158e8eea-f704-4a74-a4c1-961f2a7605bb.orchids.cloud to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+⨯ upstream image response failed for https://images.unsplash.com/photo-1696446702183-cbd17c59a8f3?w=600&q=75 404
+ GET / 200 in 83ms (compile: 3ms, render: 80ms)
+ GET /listings 200 in 600ms (compile: 543ms, render: 56ms)
+ GET /post-ad 200 in 543ms (compile: 491ms, render: 51ms)
+ GET /dashboard 200 in 557ms (compile: 487ms, render: 70ms)
+ GET /admin 200 in 500ms (compile: 443ms, render: 57ms)
+ GET /listings/1 200 in 801ms (compile: 719ms, render: 82ms)
+ GET /auth 200 in 480ms (compile: 452ms, render: 29ms)
+ GET /safety 200 in 406ms (compile: 350ms, render: 57ms)
+ GET /messages/1 200 in 753ms (compile: 667ms, render: 86ms)
