@@ -15,12 +15,22 @@ export const metadata: Metadata = {
     "Liberia's #1 online classifieds marketplace. Buy and sell cars, phones, real estate, fashion, electronics and more across Monrovia, Nimba, Margibi and every county.",
   keywords: ["classifieds", "liberia", "marketplace", "buy", "sell", "monrovia", "jiji"],
   manifest: "/manifest.json",
+  // ── Apple PWA meta ────────────────────────────────────────────────────────
+  // These tags enable "Add to Home Screen" on iOS Safari.
+  // apple-touch-icon is displayed on the home screen like a native app icon.
   appleWebApp: {
-    capable: true,
-    statusBarStyle: "default",
+    capable: true,                  // <meta name="apple-mobile-web-app-capable">
+    statusBarStyle: "default",      // keeps the iOS status bar white/light
     title: "LiberiaMarket",
+    startupImage: [
+      { url: "/icons/icon-512.png" },
+    ],
   },
-  // Open Graph for social sharing
+  icons: {
+    apple: "/icons/icon-192.png",   // shown on iOS home screen
+    icon:  "/icons/icon-192.png",
+  },
+  // Open Graph for social sharing (WhatsApp link previews, Facebook, etc.)
   openGraph: {
     type: "website",
     siteName: "LiberiaMarket",
