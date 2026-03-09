@@ -2,5 +2,5 @@ client-dev.log
 server-dev.log
 client-dev.pid
 server-dev.pid
-server/.env
-client/.env
+# server/.env # Removed by Orchids to allow .env files
+# client/.env # Removed by Orchids to allow .env files
