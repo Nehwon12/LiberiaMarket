@@ -1,0 +1,6 @@
+client-dev.log
+server-dev.log
+client-dev.pid
+server-dev.pid
+server/.env
+client/.env
