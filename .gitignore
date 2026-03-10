@@ -4,3 +4,12 @@ client-dev.pid
 server-dev.pid
 # server/.env # Removed by Orchids to allow .env files
 # client/.env # Removed by Orchids to allow .env files
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# MongoDB memory server binaries
+**/.cache/mongodb-memory-server/
+**/mongodb-memory-server/
+server/.cache/
